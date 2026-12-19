@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Color Party · Matching Games</title>
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/icon.png">
+<link rel="alternate" hreflang="tr" href="./tr/index.html">
+</head><body><header><nav class="wrap"><a class="brand" href="./index.html"><img src="./art/icon.png" alt=""><span>Color Party</span></a>
+<div class="menu"><a href="./support/index.html">Support</a><a href="./privacy/index.html">Privacy</a><a class="locale" lang="tr" hreflang="tr" aria-label="Türkçe" href="./tr/index.html"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>TR</a></div></nav></header>
+<main><section class="hero"><div class="intro wrap"><div class="write">
+<h1>Match colors.<em>Start the party!</em></h1>
+<p>Decorate toys and cakes as they roll down the belt. Collect a giant figure from each world and bring them to life in your party room.</p>
+<a class="watch" id="watch" href="./media/en.mp4" aria-haspopup="dialog"><span class="play"></span>Watch trailer<b>0:30</b></a></div>
+<div class="cast" aria-hidden="true"><span class="a"></span><span class="b"></span>
+<img alt="" class="d" src="./art/dragon.png"><img alt="" class="f" src="./art/fox.png"><img alt="" class="p" src="./art/peacock.png"><i style="--x:8%;--y:25%;--s:6%;--c:#fff"></i><i style="--x:39%;--y:9%;--s:5%;--c:#fff"></i><i style="--x:77%;--y:14%;--s:7%;--c:#fff"></i><i style="--x:87%;--y:31%;--s:3%;--c:#fff"></i><i style="--x:6%;--y:67%;--s:4%;--c:#ffe14e"></i><i style="--x:35%;--y:73%;--s:4%;--c:#fff"></i><i style="--x:91%;--y:59%;--s:5%;--c:#fff"></i><i style="--x:83%;--y:78%;--s:6%;--c:#ff5594"></i><i style="--x:20%;--y:19%;--s:3%;--c:#ff5594"></i></div>
+</div></section><section class="games wrap"><h2>From the belt to the party</h2><div class="grid"><figure><img src="./art/en-dragon.png" alt="Match the order" loading="lazy"><figcaption><h3>Match the order</h3><p>What color are those wings? Match the card and trace the lightning bolt while the belt keeps moving.</p></figcaption></figure><figure><img src="./art/en-pinata.png" alt="Time your tap" loading="lazy"><figcaption><h3>Time your tap</h3><p>Tap when the swinging piñata enters the ring. Discover a different mini-game in each world.</p></figcaption></figure><figure><img src="./art/en-party.png" alt="Bring them together" loading="lazy"><figcaption><h3>Bring them together</h3><p>Dress your giant figures, pick your favorites and watch them perform the moves you chose.</p></figcaption></figure></div></section></main>
+<dialog aria-labelledby="filmname"><div class="bar"><span id="filmname">Color Party trailer</span><form method="dialog"><button aria-label="Close">×</button></form></div><video controls playsinline preload="none" poster="./art/poster.jpg" aria-label="Game footage with music, no spoken dialogue"></video></dialog><footer><div class="wrap foot"><a class="brand" href="./index.html"><img src="./art/icon.png" alt=""><span>Color Party</span></a><a href="./support/index.html">Support</a><a href="./privacy/index.html">Privacy</a><a href="mailto:quickplayarcade@outlook.com">quickplayarcade@outlook.com</a></div></footer><script>
+const watch=document.querySelector('#watch'),box=document.querySelector('dialog'),film=document.querySelector('video');
+if(box.showModal){watch.addEventListener('click',event=>{event.preventDefault();box.showModal();film.src=watch.href;film.play().catch(()=>{});});
+box.addEventListener('close',()=>{film.pause();film.removeAttribute('src');film.load();watch.focus()})}
+</script></body></html>
