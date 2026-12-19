@@ -1,20 +1,43 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>Color Party · Matching Games</title>
-<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/icon.png">
-<link rel="alternate" hreflang="tr" href="./tr/index.html">
-</head><body><header><nav class="wrap"><a class="brand" href="./index.html"><img src="./art/icon.png" alt=""><span>Color Party</span></a>
-<div class="menu"><a href="./support/index.html">Support</a><a href="./privacy/index.html">Privacy</a><a class="locale" lang="tr" hreflang="tr" aria-label="Türkçe" href="./tr/index.html"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>TR</a></div></nav></header>
-<main><section class="hero"><div class="intro wrap"><div class="write">
-<h1>Match colors.<em>Start the party!</em></h1>
-<p>Decorate toys and cakes as they roll down the belt. Collect a giant figure from each world and bring them to life in your party room.</p>
-<a class="watch" id="watch" href="./media/en.mp4" aria-haspopup="dialog"><span class="play"></span>Watch trailer<b>0:30</b></a></div>
-<div class="cast" aria-hidden="true"><span class="a"></span><span class="b"></span>
-<img alt="" class="d" src="./art/dragon.png"><img alt="" class="f" src="./art/fox.png"><img alt="" class="p" src="./art/peacock.png"><i style="--x:8%;--y:25%;--s:6%;--c:#fff"></i><i style="--x:39%;--y:9%;--s:5%;--c:#fff"></i><i style="--x:77%;--y:14%;--s:7%;--c:#fff"></i><i style="--x:87%;--y:31%;--s:3%;--c:#fff"></i><i style="--x:6%;--y:67%;--s:4%;--c:#ffe14e"></i><i style="--x:35%;--y:73%;--s:4%;--c:#fff"></i><i style="--x:91%;--y:59%;--s:5%;--c:#fff"></i><i style="--x:83%;--y:78%;--s:6%;--c:#ff5594"></i><i style="--x:20%;--y:19%;--s:3%;--c:#ff5594"></i></div>
-</div></section><section class="games wrap"><h2>From the belt to the party</h2><div class="grid"><figure><img src="./art/en-dragon.png" alt="Match the order" loading="lazy"><figcaption><h3>Match the order</h3><p>What color are those wings? Match the card and trace the lightning bolt while the belt keeps moving.</p></figcaption></figure><figure><img src="./art/en-pinata.png" alt="Time your tap" loading="lazy"><figcaption><h3>Time your tap</h3><p>Tap when the swinging piñata enters the ring. Discover a different mini-game in each world.</p></figcaption></figure><figure><img src="./art/en-party.png" alt="Bring them together" loading="lazy"><figcaption><h3>Bring them together</h3><p>Dress your giant figures, pick your favorites and watch them perform the moves you chose.</p></figcaption></figure></div></section></main>
-<dialog aria-labelledby="filmname"><div class="bar"><span id="filmname">Color Party trailer</span><form method="dialog"><button aria-label="Close">×</button></form></div><video controls playsinline preload="none" poster="./art/poster.jpg" aria-label="Game footage with music, no spoken dialogue"></video></dialog><footer><div class="wrap foot"><a class="brand" href="./index.html"><img src="./art/icon.png" alt=""><span>Color Party</span></a><a href="./support/index.html">Support</a><a href="./privacy/index.html">Privacy</a><a href="mailto:quickplayarcade@outlook.com">quickplayarcade@outlook.com</a></div></footer><script>
-const watch=document.querySelector('#watch'),box=document.querySelector('dialog'),film=document.querySelector('video');
-if(box.showModal){watch.addEventListener('click',event=>{event.preventDefault();box.showModal();film.src=watch.href;film.play().catch(()=>{});});
-box.addEventListener('close',()=>{film.pause();film.removeAttribute('src');film.load();watch.focus()})}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Hasan Can · Mobile games</title>
+<style>
+@font-face{font-family:Lato;src:url(color-party/regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Lato;src:url(color-party/heavy.ttf);font-weight:900;font-display:swap}
+*{box-sizing:border-box}body{margin:auto;padding:0 6%;color:#14243a;background:#f5f7fa;font:1.125rem/1.5 Lato,system-ui,sans-serif;max-width:1380px}
+header,footer,.langs,.name,.links{display:flex;align-items:center;gap:1rem}header,footer{justify-content:space-between;padding:1.7rem 0;border-bottom:1px solid #c9d5de}
+.name{font-weight:900;letter-spacing:-.03em;font-size:1.28rem}.mark{border-radius:15px;background:#1b2a42;color:#e9fb9b;display:grid;place-items:center;width:48px;height:48px;letter-spacing:-.08em}
+button{font:inherit;font-weight:900;border:0;border-radius:20px;color:inherit;padding:.34em .85em;background:none;cursor:pointer}
+button[aria-pressed=true]{background:#162b41;color:white}.langs{gap:0;font-size:1rem}a{color:inherit;text-underline-offset:4px}
+main{padding:clamp(2.4rem,5vw,4.7rem) 0}h1,h2,p{margin:0}h1,h2{font-size:clamp(2.2rem,4.8vw,4rem);letter-spacing:-.05em;line-height:1.12}
+article{margin-top:2rem;background:#fff;border-radius:30px;overflow:hidden;display:grid;grid-template-columns:1.2fr 1fr;box-shadow:0 10px 32px #0d315710}
+.cover{display:block;min-height:320px;position:relative}img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+div.text{padding:clamp(1.6rem,3.15vw,3rem)}h2{font-size:clamp(2.2rem,3.4vw,3.1rem)}p{color:#41536d;margin:1.1em 0 1.4em;text-wrap:pretty}
+.go{display:inline-block;color:#fff;background:#1b3658;padding:.8em 1.4em;text-decoration:none;border-radius:15px;font-weight:900}
+.go:hover{background:#475583}.links{margin-top:1.7rem;gap:1.75rem;font-size:1rem}footer{font-size:1rem;border-top:1px solid #c9d5de;border-bottom:0;flex-wrap:wrap}
+:focus-visible{outline:4px solid #1e85da;outline-offset:5px}
+@media(max-width:810px){article{grid-template-columns:1fr}.cover{min-height:0;aspect-ratio:16/9}.mark{width:38px;height:38px}.name{gap:.5rem;font-size:1.1rem}button{padding:.35em .65em}header{padding:1.1rem 0}}
+</style></head>
+<body><header><div class="name"><span class="mark" aria-hidden="true">HC</span>Hasan Can</div>
+<div class="langs"><button lang="tr" aria-pressed="false">TR</button><button lang="en" aria-pressed="true">EN</button></div></header>
+<main><h1 data-tr="Mobil oyunlar">Mobile games</h1>
+<article><a class="cover" href="color-party/" data-game=""><img alt="Color Party" src="color-party/art/poster.jpg"></a>
+<div class="text"><h2>Color Party</h2>
+<p data-tr="Oyuncakları ve pastaları süsle. Her atölyeden bir figür kazan, favorilerini parti odanda bir araya getir.">Decorate toys and cakes. Collect a figure from each workshop and bring your favorites together in your party room.</p>
+<a class="go" href="color-party/" data-game="" data-tr="Oyunu keşfet">Explore the game</a>
+<div class="links"><a href="color-party/support/" data-game="support/" data-tr="Oyuncu desteği">Player support</a><a href="color-party/privacy/" data-game="privacy/" data-tr="Gizlilik">Privacy</a></div>
+</div></article></main>
+<footer><span>Hasan Can</span><a href="https://github.com/hasancanbayram">@hasancanbayram</a></footer>
+<script>
+const texts=document.querySelectorAll('[data-tr]'),buttons=document.querySelectorAll('button');
+for(const el of texts)el.dataset.en=el.textContent;
+function show(lang){
+ document.documentElement.lang=lang;
+ for(const el of texts)el.textContent=el.dataset[lang];
+ for(const btn of buttons)btn.setAttribute('aria-pressed',String(lang===btn.lang));
+ for(const a of document.querySelectorAll('[data-game]'))a.href='color-party/'+(lang==='tr'?'tr/':'')+a.dataset.game;
+ document.title='Hasan Can · '+document.querySelector('h1').textContent;
+}
+buttons.forEach(btn=>btn.onclick=()=>show(btn.lang));
+show(navigator.language.startsWith('tr')?'tr':'en');
 </script></body></html>
