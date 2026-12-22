@@ -17,6 +17,9 @@ div.text{padding:clamp(1.6rem,3.15vw,3rem)}h2{font-size:clamp(2.2rem,3.4vw,3.1re
 .go:hover{background:#475583}.links{margin-top:1.7rem;gap:1.75rem;font-size:1rem}footer{font-size:1rem;border-top:1px solid #c9d5de;border-bottom:0;flex-wrap:wrap}
 :focus-visible{outline:4px solid #1e85da;outline-offset:5px}
 @media(max-width:810px){article{grid-template-columns:1fr}.cover{min-height:0;aspect-ratio:16/9}.mark{width:38px;height:38px}.name{gap:.5rem;font-size:1.1rem}button{padding:.35em .65em}header{padding:1.1rem 0}}
+.tide{background:radial-gradient(ellipse at center,#12bcce,#053873 69%,#112448);overflow:hidden}
+.tide img{width:38%;height:auto;top:50%;left:34%;transform:translate(-50%,-48%) rotate(-10deg);border:4px solid #fff;border-radius:12%/6%;box-shadow:0 14px 32px #001d57a3;z-index:2}
+.tide img+img{left:68%;transform:translate(-50%,-43%) rotate(10deg);border-color:#ffe387;z-index:1}
 </style></head>
 <body><header><div class="name"><span class="mark" aria-hidden="true">HC</span>Hasan Can</div>
 <div class="langs"><button lang="tr" aria-pressed="false">TR</button><button lang="en" aria-pressed="true">EN</button></div></header>
@@ -26,6 +29,12 @@ div.text{padding:clamp(1.6rem,3.15vw,3rem)}h2{font-size:clamp(2.2rem,3.4vw,3.1re
 <p data-tr="Oyuncakları ve pastaları süsle. Her atölyeden bir figür kazan, favorilerini parti odanda bir araya getir.">Decorate toys and cakes. Collect a figure from each workshop and bring your favorites together in your party room.</p>
 <a class="go" href="color-party/" data-game="" data-tr="Oyunu keşfet">Explore the game</a>
 <div class="links"><a href="color-party/support/" data-game="support/" data-tr="Oyuncu desteği">Player support</a><a href="color-party/privacy/" data-game="privacy/" data-tr="Gizlilik">Privacy</a></div>
+</div></article>
+<article><a class="cover tide" href="tidetail/" data-tide=""><img src="tidetail/art/en-island.jpg" alt="TideTail"><img src="tidetail/art/en-dragon.jpg" alt=""></a>
+<div class="text"><h2>TideTail</h2>
+<p data-tr="Kip ile iskeleden dalgalara atla. Ejderhaya bin, gökyüzünde halkalardan geç ve Kral Yengeç’le savaş. Yakında iPhone ve iPad’de.">Leap from the pier into the waves with Kip. Ride a dragon, fly through rings and take on King Crab. Coming to iPhone and iPad.</p>
+<a class="go" href="tidetail/" data-tide="" data-tr="Oyunu keşfet">Explore the game</a>
+<div class="links"><a href="tidetail/support/" data-tide="support/" data-tr="Oyuncu desteği">Player support</a><a href="tidetail/privacy/" data-tide="privacy/" data-tr="Gizlilik">Privacy</a></div>
 </div></article></main>
 <footer><span>Hasan Can</span><a href="https://github.com/hasancanbayram">@hasancanbayram</a></footer>
 <script>
@@ -36,6 +45,7 @@ function show(lang){
  for(const el of texts)el.textContent=el.dataset[lang];
  for(const btn of buttons)btn.setAttribute('aria-pressed',String(lang===btn.lang));
  for(const a of document.querySelectorAll('[data-game]'))a.href='color-party/'+(lang==='tr'?'tr/':'')+a.dataset.game;
+ for(const a of document.querySelectorAll('[data-tide]'))a.href='tidetail/'+(lang==='tr'?'tr/':'')+a.dataset.tide;
  document.title='Hasan Can · '+document.querySelector('h1').textContent;
 }
 buttons.forEach(btn=>btn.onclick=()=>show(btn.lang));

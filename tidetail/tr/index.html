@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TideTail: Sonsuz Koşu</title><meta name="description" content="Kip ile tropik adalarda koş, sörf tahtana atla ve Kral Yengeç’le savaş. Dört aracın özel güçlerini keşfet."><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://hasancanbayram.github.io/tidetail/tr/"><link rel="alternate" hreflang="en" href="https://hasancanbayram.github.io/tidetail/"><link rel="alternate" hreflang="tr" href="https://hasancanbayram.github.io/tidetail/tr/">
+<meta property="og:title" content="TideTail: Sonsuz Koşu"><meta property="og:description" content="Kip ile tropik adalarda koş, sörf tahtana atla ve Kral Yengeç’le savaş. Dört aracın özel güçlerini keşfet."><meta property="og:image" content="https://hasancanbayram.github.io/tidetail/art/tr-island.jpg">
+<link rel="stylesheet" href="../game.css"><link rel="icon" href="../art/icon.png">
+</head><body>
+<header><a class="logo" href="../tr/"><img src="../art/icon.png" width="48" height="48" alt="">TideTail</a>
+<nav><a href="../tr/support/">Destek</a><a href="../tr/privacy/">Gizlilik</a><a class="lang" href="../" lang="en" hreflang="en" aria-label="English">EN</a></nav></header><main>
+<section class="hero"><div><p class="tag">Yakında iPhone ve iPad’de</p>
+<h1>Tide<span>Tail</span></h1><h2>Adalarda sonsuz koşu</h2>
+<p class="lead">Kip ile tropik adalarda koş, sörf tahtana atla ve Kral Yengeç’le savaş. Dört aracın özel güçlerini keşfet.</p>
+<div class="actions"><a class="btn" href="#rides">Aracını seç <span aria-hidden="true">↓</span></a>
+<a href="../tr/support/">Nasıl oynanır?</a></div></div>
+<div class="devices"><img width="540" height="1080" src="../art/tr-island.jpg" alt="Kip, adanın ahşap iskelesinde kasalardan kaçıyor" fetchpriority="high"><img width="540" height="1080" src="../art/tr-boss.jpg" alt="Kral Yengeç’in önünde halkalardan geçiş" ></div></section>
+<section class="rides" id="rides"><img width="540" height="1080" src="../art/tr-dragon.jpg" alt="Ejderha" id="ride-img">
+<div><p class="tag">Macera modu</p><h2>Dört farklı sürüş</h2>
+<div class="tabs" role="group" aria-label="Araçlar"><button type="button" data-src="../art/tr-dragon.jpg" data-note="Buz kilitleriyle aynı hizaya gel ve ateş püskürt. Peş peşe hedefler çıktığında meteor yağmurunu başlat." aria-pressed="true">Ejderha</button><button type="button" data-src="../art/tr-jet.jpg" data-note="Şamandıraların arasından geçmek için parmağını kaydır. Düzlüğe çıkınca turboyu aç ve yakındaki altınları kendine çek." aria-pressed="false">Jet ski</button><button type="button" data-src="../art/tr-carpet.jpg" data-note="Bulutların üstüne yükselmek için basılı tut. Parmağını bırakıp alçaktaki halkayı yakala. Geçişler daralınca zamanı yavaşlat." aria-pressed="false">Uçan halı</button><button type="button" data-src="../art/tr-mine.jpg" data-note="Makas kilitlenmeden rayı değiştir. Dinamitle kayayı kır ve altınlarla dolu gizli tünele gir." aria-pressed="false">Maden vagonu</button></div>
+<p id="ride-note" aria-live="polite">Buz kilitleriyle aynı hizaya gel ve ateş püskürt. Peş peşe hedefler çıktığında meteor yağmurunu başlat.</p>
+<p class="sun">Parkurda dört mührü de toplarsan o araç için altı parça kazanırsın. Parçaları Garaj’da kullan.</p></div></section>
+<section class="story"><div><p class="tag">Kip ile tanış</p>
+<h2>Bir tilki, on beş stil</h2>
+<p class="lead">Bir stil seç ve o stile özel görevleri tamamlayarak kostümünü ve silahını aç. Yeni bir hedef aradığında Haftalık Sefer’de kendi rekorunu geçmeye çalış.</p></div>
+<img width="540" height="1080" src="../art/tr-style.jpg" alt="Kip, mavi ve altın renkli efsanevi kostümüyle" loading="lazy"></section>
+<script>
+const options=document.querySelectorAll('.tabs button'), screenShot=document.querySelector('#ride-img');
+for(const btn of options)btn.addEventListener('click',()=>{
+ for(const item of options)item.setAttribute('aria-pressed',String(item===btn));
+ screenShot.src=btn.dataset.src;screenShot.alt=btn.textContent;
+ document.querySelector('#ride-note').textContent=btn.dataset.note;
+});
+</script></main>
+<footer><a href="../../">Hasan Can Bayram</a><nav><a href="../tr/support/">Destek</a><a href="../tr/privacy/">Gizlilik</a></nav><a href="mailto:quickplayarcade@outlook.com?subject=TideTail">quickplayarcade@outlook.com</a></footer>
+</body></html>

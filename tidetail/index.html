@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TideTail: Endless Runner</title><meta name="description" content="Run with Kip across tropical islands, leap onto a surfboard and take on King Crab. Explore four rides, each with a power of its own."><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://hasancanbayram.github.io/tidetail/"><link rel="alternate" hreflang="en" href="https://hasancanbayram.github.io/tidetail/"><link rel="alternate" hreflang="tr" href="https://hasancanbayram.github.io/tidetail/tr/">
+<meta property="og:title" content="TideTail: Endless Runner"><meta property="og:description" content="Run with Kip across tropical islands, leap onto a surfboard and take on King Crab. Explore four rides, each with a power of its own."><meta property="og:image" content="https://hasancanbayram.github.io/tidetail/art/en-island.jpg">
+<link rel="stylesheet" href="./game.css"><link rel="icon" href="./art/icon.png">
+</head><body>
+<header><a class="logo" href="./"><img src="./art/icon.png" width="48" height="48" alt="">TideTail</a>
+<nav><a href="./support/">Support</a><a href="./privacy/">Privacy</a><a class="lang" href="./tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></nav></header><main>
+<section class="hero"><div><p class="tag">Coming to iPhone &amp; iPad</p>
+<h1>Tide<span>Tail</span></h1><h2>An endless runner at sea</h2>
+<p class="lead">Run with Kip across tropical islands, leap onto a surfboard and take on King Crab. Explore four rides, each with a power of its own.</p>
+<div class="actions"><a class="btn" href="#rides">Choose your ride <span aria-hidden="true">↓</span></a>
+<a href="./support/">How to play</a></div></div>
+<div class="devices"><img width="540" height="1080" src="./art/en-island.jpg" alt="Kip dodges crates on a wooden island pier" fetchpriority="high"><img width="540" height="1080" src="./art/en-boss.jpg" alt="Surfing through rings past King Crab" ></div></section>
+<section class="rides" id="rides"><img width="540" height="1080" src="./art/en-dragon.jpg" alt="Dragon" id="ride-img">
+<div><p class="tag">Adventure mode</p><h2>Four ways to race</h2>
+<div class="tabs" role="group" aria-label="Vehicles"><button type="button" data-src="./art/en-dragon.jpg" data-note="Line up with the ice locks and breathe fire. Call down meteors when several targets stand in your way." aria-pressed="true">Dragon</button><button type="button" data-src="./art/en-jet.jpg" data-note="Drag to steer between the buoys. Hit turbo on the straight and pull nearby coins into your wake." aria-pressed="false">Jet ski</button><button type="button" data-src="./art/en-carpet.jpg" data-note="Hold to rise above the clouds and release to dip through the rings. Slow time when the gaps get tight." aria-pressed="false">Flying carpet</button><button type="button" data-src="./art/en-mine.jpg" data-note="Switch tracks before the junction locks. Use dynamite to uncover a hidden tunnel lined with gold." aria-pressed="false">Mine cart</button></div>
+<p id="ride-note" aria-live="polite">Line up with the ice locks and breathe fire. Call down meteors when several targets stand in your way.</p>
+<p class="sun">Collect all four seals in a course to earn six parts for that ride. Upgrade it in the Garage.</p></div></section>
+<section class="story"><div><p class="tag">Meet Kip</p>
+<h2>One fox, fifteen styles</h2>
+<p class="lead">Choose a style and take on its missions to unlock a signature outfit and weapon. For a new challenge, try the weekly course and beat your own best.</p></div>
+<img width="540" height="1080" src="./art/en-style.jpg" alt="Kip in a blue and gold legendary costume" loading="lazy"></section>
+<script>
+const options=document.querySelectorAll('.tabs button'), screenShot=document.querySelector('#ride-img');
+for(const btn of options)btn.addEventListener('click',()=>{
+ for(const item of options)item.setAttribute('aria-pressed',String(item===btn));
+ screenShot.src=btn.dataset.src;screenShot.alt=btn.textContent;
+ document.querySelector('#ride-note').textContent=btn.dataset.note;
+});
+</script></main>
+<footer><a href="./../">Hasan Can Bayram</a><nav><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav><a href="mailto:quickplayarcade@outlook.com?subject=TideTail">quickplayarcade@outlook.com</a></footer>
+</body></html>
