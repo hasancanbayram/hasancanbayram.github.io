@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandarin Cove · Merge &amp; Story</title><meta name="description" content="Merge two tangerines and fill your first order. Reopen a seaside café with Defne and her grandmother Nermin, then follow the clues on an old postcard."><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://hasancanbayram.github.io/mandarin-cove/"><link rel="alternate" hreflang="en" href="https://hasancanbayram.github.io/mandarin-cove/"><link rel="alternate" hreflang="tr" href="https://hasancanbayram.github.io/mandarin-cove/tr/">
+<meta property="og:title" content="Mandarin Cove · Merge &amp; Story"><meta property="og:description" content="Merge two tangerines and fill your first order. Reopen a seaside café with Defne and her grandmother Nermin, then follow the clues on an old postcard."><meta property="og:image" content="https://hasancanbayram.github.io/mandarin-cove/art/cove.jpg">
+<link rel="stylesheet" href="/mandarin-cove/game.css"><link rel="icon" href="/mandarin-cove/art/icon.png">
+</head><body>
+<header><a class="logo" href="/mandarin-cove/"><img src="/mandarin-cove/art/icon.png" width="48" height="48" alt="">Mandarin Cove</a>
+<nav><a href="/mandarin-cove/support/">Support</a> <a href="/mandarin-cove/privacy/">Privacy</a> <a class="lang" href="/mandarin-cove/tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></nav></header>
+<main><section class="hero"><div><p class="tag">Coming to iPhone &amp; iPad</p>
+<h1>Mandarin <span>Cove</span></h1>
+<h2>A secret under a coffee cup</h2>
+<p class="lead">Merge two tangerines and fill your first order. Reopen a seaside café with Defne and her grandmother Nermin, then follow the clues on an old postcard.</p>
+<div class="actions"><a class="btn" href="#seasons">Explore the cove <span aria-hidden="true">↓</span></a>
+<a href="/mandarin-cove/support/">How to play</a></div></div>
+<div class="devices"><img width="540" height="960" src="/mandarin-cove/art/en-board.jpg" alt="Leyla’s café order above the merge board" fetchpriority="high"><img width="540" height="960" src="/mandarin-cove/art/en-choice.jpg" alt="Defne considers two ways of finding Leyla"></div></section>
+<section class="seasons" id="seasons"><div class="views" aria-hidden="true"><div></div><div></div><div></div><div></div></div>
+<div><p class="tag">Defne’s album</p><h2>Four seasons, sixteen views</h2>
+<p>Pick a season to look around. In the game, find the hidden detail in each scene to bring it to your board.</p>
+<div class="tabs" role="group" aria-label="Seasons"><button type="button" data-season="spring" data-note="School Garden, Tiled Steps, Old Classroom and Flower Bridge." aria-pressed="true">Spring</button><button type="button" data-season="summer" data-note="Apiary Terrace, Film Archive, Bay House and Night Market." aria-pressed="false">Summer</button><button type="button" data-season="autumn" data-note="Morning Ferry, Mulberry Pier, Fog Point and Harvest Market." aria-pressed="false">Autumn</button><button type="button" data-season="winter" data-note="The Far Shore, Stone Oven Bakery, Olive Grove Trail and Winter Supper." aria-pressed="false">Winter</button></div>
+<p id="season-note" aria-live="polite">School Garden, Tiled Steps, Old Classroom and Flower Bridge.</p></div></section>
+<section class="story"><div><p class="tag">A postcard from the café</p>
+<h2>Send Ege to the florist or ask Nermin to leave a note?</h2>
+<p class="lead">Your decision changes the next order and the keepsake you’ll save in your album. Play the sisters’ entire story for free. The Sunset Café theme and rewarded ads are optional.</p>
+<a href="/mandarin-cove/support/">Player support</a></div>
+<img width="1400" height="700" src="/mandarin-cove/art/cove.jpg" alt="The family café overlooking the lighthouse" loading="lazy"></section>
+<script>
+const choices=document.querySelectorAll('.tabs button'),photos=document.querySelector('.views'),note=document.querySelector('#season-note');
+for(const button of choices)button.addEventListener('click',()=>{
+  for(const item of choices)item.setAttribute('aria-pressed',String(item===button));
+  photos.dataset.season=button.dataset.season;
+  note.textContent=button.dataset.note;
+});
+</script></main>
+<footer><a href="/">Hasan Can Bayram</a><nav><a href="/mandarin-cove/support/">Support</a> <a href="/mandarin-cove/privacy/">Privacy</a></nav><a href="mailto:quickplayarcade@outlook.com?subject=Mandarin%20Cove">quickplayarcade@outlook.com</a></footer>
+</body></html>

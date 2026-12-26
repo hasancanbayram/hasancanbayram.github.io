@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandalina Koyu · Birleştir ve keşfet</title><meta name="description" content="İki mandalinayı birleştir, ilk siparişi hazırla. Defne ve anneannesi Nermin’le sahil kafesini açıp eski bir kartpostalın izini sür."><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://hasancanbayram.github.io/mandarin-cove/tr/"><link rel="alternate" hreflang="en" href="https://hasancanbayram.github.io/mandarin-cove/"><link rel="alternate" hreflang="tr" href="https://hasancanbayram.github.io/mandarin-cove/tr/">
+<meta property="og:title" content="Mandalina Koyu · Birleştir ve keşfet"><meta property="og:description" content="İki mandalinayı birleştir, ilk siparişi hazırla. Defne ve anneannesi Nermin’le sahil kafesini açıp eski bir kartpostalın izini sür."><meta property="og:image" content="https://hasancanbayram.github.io/mandarin-cove/art/cove.jpg">
+<link rel="stylesheet" href="/mandarin-cove/game.css"><link rel="icon" href="/mandarin-cove/art/icon.png">
+</head><body>
+<header><a class="logo" href="/mandarin-cove/tr/"><img src="/mandarin-cove/art/icon.png" width="48" height="48" alt="">Mandalina Koyu</a>
+<nav><a href="/mandarin-cove/tr/support/">Destek</a> <a href="/mandarin-cove/tr/privacy/">Gizlilik</a> <a class="lang" href="/mandarin-cove/" lang="en" hreflang="en" aria-label="English">EN</a></nav></header>
+<main><section class="hero"><div><p class="tag">Yakında iPhone ve iPad’de</p>
+<h1>Mandalina <span>Koyu</span></h1>
+<h2>Bir fincanın altındaki sır</h2>
+<p class="lead">İki mandalinayı birleştir, ilk siparişi hazırla. Defne ve anneannesi Nermin’le sahil kafesini açıp eski bir kartpostalın izini sür.</p>
+<div class="actions"><a class="btn" href="#seasons">Koyu keşfet <span aria-hidden="true">↓</span></a>
+<a href="/mandarin-cove/tr/support/">Nasıl oynanır?</a></div></div>
+<div class="devices"><img width="540" height="1110" src="/mandarin-cove/art/tr-board.jpg" alt="Kafede Leyla’nın siparişi ve birleştirme tahtası" fetchpriority="high"><img width="540" height="1110" src="/mandarin-cove/art/tr-choice.jpg" alt="Defne, Leyla’nın izini sürmek için iki yol arasında seçim yapıyor"></div></section>
+<section class="seasons" id="seasons"><div class="views" aria-hidden="true"><div></div><div></div><div></div><div></div></div>
+<div><p class="tag">Defne’nin albümü</p><h2>Dört mevsim, on altı manzara</h2>
+<p>Bir mevsim seç. Oyunda her manzaradaki gizli ayrıntıyı bulup o yeri tahtana taşıyabilirsin.</p>
+<div class="tabs" role="group" aria-label="Mevsimler"><button type="button" data-season="spring" data-note="Okul Bahçesi, Çinili Merdiven, Eski Derslik ve Çiçek Köprüsü." aria-pressed="true">İlkbahar</button><button type="button" data-season="summer" data-note="Arı Terası, Film Arşivi, Koyun Evi ve Gece Pazarı." aria-pressed="false">Yaz</button><button type="button" data-season="autumn" data-note="Sabah Vapuru, Dutaltı İskelesi, Sis Burnu ve Hasat Pazarı." aria-pressed="false">Sonbahar</button><button type="button" data-season="winter" data-note="Karşı Kıyı, Taş Fırın, Zeytinlik Yolu ve Kış Sofrası." aria-pressed="false">Kış</button></div>
+<p id="season-note" aria-live="polite">Okul Bahçesi, Çinili Merdiven, Eski Derslik ve Çiçek Köprüsü.</p></div></section>
+<section class="story"><div><p class="tag">Kafeden bir kartpostal</p>
+<h2>Ege çiçekçiye mi gitsin, Nermin bir not mu bıraksın?</h2>
+<p class="lead">Kararın bir sonraki siparişi ve albümünde kalacak hatırayı değiştirir. İki kız kardeşin öyküsünü ücretsiz tamamlayabilirsin. Günbatımı Kafesi teması ve mühür veren reklamlar isteğe bağlıdır.</p>
+<a href="/mandarin-cove/tr/support/">Oyuncu desteği</a></div>
+<img width="1400" height="700" src="/mandarin-cove/art/cove.jpg" alt="Koydaki deniz fenerine bakan aile kafesi" loading="lazy"></section>
+<script>
+const choices=document.querySelectorAll('.tabs button'),photos=document.querySelector('.views'),note=document.querySelector('#season-note');
+for(const button of choices)button.addEventListener('click',()=>{
+  for(const item of choices)item.setAttribute('aria-pressed',String(item===button));
+  photos.dataset.season=button.dataset.season;
+  note.textContent=button.dataset.note;
+});
+</script></main>
+<footer><a href="/">Hasan Can Bayram</a><nav><a href="/mandarin-cove/tr/support/">Destek</a> <a href="/mandarin-cove/tr/privacy/">Gizlilik</a></nav><a href="mailto:quickplayarcade@outlook.com?subject=Mandarin%20Cove">quickplayarcade@outlook.com</a></footer>
+</body></html>
