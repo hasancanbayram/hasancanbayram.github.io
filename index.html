@@ -41,6 +41,12 @@ div.text{padding:clamp(1.6rem,3.15vw,3rem)}h2{font-size:clamp(2.2rem,3.4vw,3.1re
 <p data-tr="Defne’yle mandalinaları birleştir, sahil kafesini aç ve bir kartpostaldan yola çıkarak iki kız kardeşin öyküsünü keşfet. Yakında iPhone ve iPad’de.">Merge tangerines, reopen the seaside café with Defne and follow an old postcard to uncover the story of two sisters. Coming to iPhone and iPad.</p>
 <a class="go" href="mandarin-cove/" data-cove="" data-tr="Oyunu keşfet">Explore the game</a>
 <div class="links"><a href="mandarin-cove/support/" data-cove="support/" data-tr="Oyuncu desteği">Player support</a><a href="mandarin-cove/privacy/" data-cove="privacy/" data-tr="Gizlilik">Privacy</a></div>
+</div></article>
+<article><a class="cover" href="capy-springs/" data-capy=""><img src="capy-springs/art/sakura.webp" alt="Capy Springs" loading="lazy"></a>
+<div class="text"><h2>Capy Springs</h2>
+<p data-tr="Momo’nun en sevdiği ikramı bul, bahçeni büyüt ve dokuz kaplıcada kapibaraları ağırla.">Find Momo’s favorite treat, grow your garden and welcome capybaras to nine hot springs.</p>
+<a class="go" href="capy-springs/" data-capy="" data-tr="Oyunu keşfet">Explore the game</a>
+<div class="links"><a href="capy-springs/support/" data-capy="support/" data-tr="Oyuncu desteği">Player support</a><a href="capy-springs/privacy/" data-capy="privacy/" data-tr="Gizlilik politikası">Privacy policy</a></div>
 </div></article></main>
 <footer><span>Hasan Can</span><a href="https://github.com/hasancanbayram">@hasancanbayram</a></footer>
 <script>
@@ -53,6 +59,7 @@ function show(lang){
  for(const a of document.querySelectorAll('[data-game]'))a.href='color-party/'+(lang==='tr'?'tr/':'')+a.dataset.game;
  for(const a of document.querySelectorAll('[data-tide]'))a.href='tidetail/'+(lang==='tr'?'tr/':'')+a.dataset.tide;
  for(const a of document.querySelectorAll('[data-cove]'))a.href='mandarin-cove/'+(lang==='tr'?'tr/':'')+a.dataset.cove;
+ for(const a of document.querySelectorAll('[data-capy]'))a.href='capy-springs/'+(a.dataset.capy?(lang==='tr'?'tr/':'')+a.dataset.capy:'?lang='+(lang==='tr'?'tr':'en-US'));
  document.title='Hasan Can · '+document.querySelector('h1').textContent;
 }
 buttons.forEach(btn=>btn.onclick=()=>show(btn.lang));
